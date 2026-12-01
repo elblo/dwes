@@ -258,7 +258,7 @@ Para las siguientes pruebas rápidas crea la base de datos *instituto* con la ta
 
         $dsn = 'mysql:host=127.0.0.1;port=3306;dbname=instituto';
         $usuario = 'root';
-        $contraseña = '';
+        $password = '';
         $opciones = [
             PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION, // Le indicamos que en caso de errores lance excepciones
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,       // Configurar el modo de obtención de resultados (mediante arrays asociativos)
@@ -266,7 +266,7 @@ Para las siguientes pruebas rápidas crea la base de datos *instituto* con la ta
         ];
 
         try {
-            $mbd = new PDO($dsn, $usuario, $contraseña, $opciones);
+            $mbd = new PDO($dsn, $usuario, $password, $opciones);
             echo "Conexión exitosa a la base de datos.";
         } catch (PDOException $e) {
             echo 'Falló la conexión: ' . $e->getMessage();
